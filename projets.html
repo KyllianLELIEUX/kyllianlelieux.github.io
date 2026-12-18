@@ -1,20 +1,21 @@
 <!DOCTYPE html>
-<html lang="fr">
+<html lang="fr" data-bs-theme="dark">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="Portfolio de Kyllian LELIEUX, étudiant en BUT Réseaux et Télécommunications, parcours Cybersécurité.">
+<meta name="theme-color" content="#0b0e13">
 <title>Projets | Kyllian LELIEUX</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Serif:wght@500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
 <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
 <link href="css/style.css" rel="stylesheet">
 </head>
 <body>
 <a class="visually-hidden-focusable skip" href="#contenu">Aller au contenu</a>
 <header>
-<nav class="navbar navbar-expand-md navbar-dark site-nav">
+<nav class="navbar navbar-expand-md navbar-dark fixed-top site-nav">
 <div class="container">
 <a class="navbar-brand" href="index.html">Kyllian LELIEUX</a>
 <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Ouvrir le menu"><span class="navbar-toggler-icon"></span></button>
@@ -22,12 +23,7 @@
 </div></nav>
 </header>
 <main id="contenu">
-
-<section class="section"><div class="container">
-<h1>Projets</h1>
-<p class="lead muted">Des réalisations personnelles ou de formation, avec leur contexte et leur résultat.</p>
-<div class="row g-4 mt-1"><div class="col-md-4"><article class="proj"><div class="proj-img" aria-hidden="true"></div><h3>Projet 1 : à compléter</h3><p>Décrivez en deux phrases l’objectif du projet et ce que vous avez réalisé.</p><span class="tag">Réseau</span></article></div><div class="col-md-4"><article class="proj"><div class="proj-img" aria-hidden="true"></div><h3>Projet 2 : à compléter</h3><p>Ajoutez un lien vers le dépôt GitHub ou une vidéo YouTube si possible.</p><span class="tag">Sécurité</span></article></div><div class="col-md-4"><article class="proj"><div class="proj-img" aria-hidden="true"></div><h3>Projet 3 : à compléter</h3><p>Cette page vous servira de base pour vos futurs projets.</p><span class="tag">Programmation</span></article></div></div>
-</div></section>
+<section class="page-head"><div class="container"><h1 class="grad">Projets</h1><p class="lead muted mb-0">Mes réalisations, avec leur contexte et leur résultat.</p></div></section><section class="section"><div class="container"><div class="filters" role="group" aria-label="Filtrer les projets"><button type="button" data-filter="all" aria-pressed="true" class="on">Tout</button><button type="button" data-filter="reseau" aria-pressed="false">Réseau</button><button type="button" data-filter="securite" aria-pressed="false">Sécurité</button><button type="button" data-filter="programmation" aria-pressed="false">Programmation</button></div><div class="row g-4"><div class="col-md-4 p-item reveal" data-cat="reseau"><article class="card-x"><div class="proj-img" aria-hidden="true"></div><h3 class="h5">Projet 1 : à compléter</h3><p class="muted">Décrivez en deux phrases l’objectif du projet et ce que vous avez réalisé.</p><span class="tag">#reseau</span></article></div><div class="col-md-4 p-item reveal" data-cat="securite"><article class="card-x"><div class="proj-img" aria-hidden="true"></div><h3 class="h5">Projet 2 : à compléter</h3><p class="muted">Ajoutez un lien vers le dépôt GitHub ou une vidéo YouTube si possible.</p><span class="tag">#securite</span></article></div><div class="col-md-4 p-item reveal" data-cat="programmation"><article class="card-x"><div class="proj-img" aria-hidden="true"></div><h3 class="h5">Projet 3 : à compléter</h3><p class="muted">Cette page vous servira de base pour vos futurs projets.</p><span class="tag">#programmation</span></article></div></div></div></section>
 </main>
 <footer class="site-footer">
 <div class="container d-flex flex-column flex-md-row justify-content-between gap-3">
@@ -36,9 +32,11 @@
 <li class="list-inline-item"><a href="mentions.html#mentions">Mentions légales</a></li>
 <li class="list-inline-item"><a href="mentions.html#credits">Crédits</a></li>
 <li class="list-inline-item"><a href="https://github.com/kyllianlelieux" target="_blank" rel="noopener">GitHub</a></li>
+<li class="list-inline-item"><a href="mailto:kyllianlelieux.pro@gmail.com">Contact</a></li>
 </ul>
 </div>
 </footer>
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/main.js"></script>
 </body>
 </html>

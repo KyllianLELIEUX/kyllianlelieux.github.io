@@ -1,20 +1,21 @@
 <!DOCTYPE html>
-<html lang="fr">
+<html lang="fr" data-bs-theme="dark">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="Portfolio de Kyllian LELIEUX, étudiant en BUT Réseaux et Télécommunications, parcours Cybersécurité.">
+<meta name="theme-color" content="#0b0e13">
 <title>Traces : Connecter | Kyllian LELIEUX</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Serif:wght@500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
 <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
 <link href="../css/style.css" rel="stylesheet">
 </head>
 <body>
 <a class="visually-hidden-focusable skip" href="#contenu">Aller au contenu</a>
 <header>
-<nav class="navbar navbar-expand-md navbar-dark site-nav">
+<nav class="navbar navbar-expand-md navbar-dark fixed-top site-nav">
 <div class="container">
 <a class="navbar-brand" href="../index.html">Kyllian LELIEUX</a>
 <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Ouvrir le menu"><span class="navbar-toggler-icon"></span></button>
@@ -22,16 +23,11 @@
 </div></nav>
 </header>
 <main id="contenu">
-
-<section class="section"><div class="container trace-page">
-<p><a href="../portfolio.html">← Retour au portfolio</a></p>
-<h1>Compétence : Connecter</h1>
-<p class="lead muted">Concevoir, configurer et dépanner les infrastructures réseau.</p><article class="trace"><h2>Configurer un réseau local</h2><p>Plan d’adressage, VLAN et configuration d’un commutateur, avec schéma du réseau.</p>
-<div class="trace-box">Emplacement de la trace : ajoutez ici une capture d’écran commentée, un extrait de configuration ou un schéma. Placez l’image dans le dossier <code>images/</code> et appelez-la avec <code>&lt;img src="../images/nom.png" alt="description"&gt;</code>. Gardez des images légères.</div>
-<p class="small muted">SAÉ concernée : à compléter · Apprentissage critique : à compléter selon le PN.</p></article><article class="trace"><h2>Analyser et dépanner la connectivité</h2><p>Capture Wireshark commentée et diagnostic d’une panne réseau.</p>
-<div class="trace-box">Emplacement de la trace : ajoutez ici une capture d’écran commentée, un extrait de configuration ou un schéma. Placez l’image dans le dossier <code>images/</code> et appelez-la avec <code>&lt;img src="../images/nom.png" alt="description"&gt;</code>. Gardez des images légères.</div>
-<p class="small muted">SAÉ concernée : à compléter · Apprentissage critique : à compléter selon le PN.</p></article>
-</div></section>
+<section class="page-head"><div class="container"><h1 class="grad">Compétence : Connecter</h1><p class="lead muted mb-0">Concevoir, configurer et dépanner les infrastructures réseau.</p></div></section><section class="section"><div class="container" style="max-width:860px"><p><a href="../portfolio.html">← Retour au portfolio</a></p><article class="card-x mb-4 reveal"><h2 class="h4">Configurer un réseau local</h2><p class="muted">Plan d’adressage, VLAN et configuration d’un commutateur, avec schéma.</p>
+<div class="trace-box">Emplacement de la trace : capture d’écran commentée, extrait de configuration ou schéma. Ajoutez le fichier dans <code>images/</code> et appelez-le avec <code>&lt;img src="../images/nom.png" alt="description" class="img-fluid"&gt;</code>.</div>
+<p class="small muted mt-3 mb-0 mono">SAÉ concernée : à compléter · Apprentissage critique : à compléter</p></article><article class="card-x mb-4 reveal"><h2 class="h4">Analyser et dépanner la connectivité</h2><p class="muted">Capture Wireshark commentée et diagnostic d’une panne.</p>
+<div class="trace-box">Emplacement de la trace : capture d’écran commentée, extrait de configuration ou schéma. Ajoutez le fichier dans <code>images/</code> et appelez-le avec <code>&lt;img src="../images/nom.png" alt="description" class="img-fluid"&gt;</code>.</div>
+<p class="small muted mt-3 mb-0 mono">SAÉ concernée : à compléter · Apprentissage critique : à compléter</p></article></div></section>
 </main>
 <footer class="site-footer">
 <div class="container d-flex flex-column flex-md-row justify-content-between gap-3">
@@ -40,9 +36,11 @@
 <li class="list-inline-item"><a href="../mentions.html#mentions">Mentions légales</a></li>
 <li class="list-inline-item"><a href="../mentions.html#credits">Crédits</a></li>
 <li class="list-inline-item"><a href="https://github.com/kyllianlelieux" target="_blank" rel="noopener">GitHub</a></li>
+<li class="list-inline-item"><a href="mailto:kyllianlelieux.pro@gmail.com">Contact</a></li>
 </ul>
 </div>
 </footer>
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="../js/main.js"></script>
 </body>
 </html>

@@ -1,20 +1,21 @@
 <!DOCTYPE html>
-<html lang="fr">
+<html lang="fr" data-bs-theme="dark">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="Portfolio de Kyllian LELIEUX, étudiant en BUT Réseaux et Télécommunications, parcours Cybersécurité.">
+<meta name="theme-color" content="#0b0e13">
 <title>Portfolio | Kyllian LELIEUX</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Serif:wght@500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
 <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
 <link href="css/style.css" rel="stylesheet">
 </head>
 <body>
 <a class="visually-hidden-focusable skip" href="#contenu">Aller au contenu</a>
 <header>
-<nav class="navbar navbar-expand-md navbar-dark site-nav">
+<nav class="navbar navbar-expand-md navbar-dark fixed-top site-nav">
 <div class="container">
 <a class="navbar-brand" href="index.html">Kyllian LELIEUX</a>
 <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Ouvrir le menu"><span class="navbar-toggler-icon"></span></button>
@@ -22,18 +23,7 @@
 </div></nav>
 </header>
 <main id="contenu">
-
-<section class="section"><div class="container">
-<h1>Portfolio de compétences</h1>
-<p class="lead muted">Les trois compétences du programme national R&amp;T de première année, chacune reliée à des traces de mes SAÉ.</p>
-<div class="row g-4 mt-1"><div class="col-lg-4"><article class="comp-full"><h2>Administrer</h2><p>Gérer et sécuriser les systèmes et les services d’un réseau.</p>
-<p class="small fw-semibold mb-1">Traces prévues (AC à recopier depuis le PN)</p><ul><li><strong>Installer et configurer un système Linux</strong><br><span class="muted">Installation d’une machine virtuelle Debian, gestion des utilisateurs et des droits.</span></li><li><strong>Mettre en place des services de base</strong><br><span class="muted">Configuration d’un service (SSH, DHCP, DNS…) avec extraits de configuration commentés.</span></li></ul>
-<a class="btn btn-accent" href="traces/administrer.html">Voir les traces</a></article></div><div class="col-lg-4"><article class="comp-full"><h2>Connecter</h2><p>Concevoir, configurer et dépanner les infrastructures réseau.</p>
-<p class="small fw-semibold mb-1">Traces prévues (AC à recopier depuis le PN)</p><ul><li><strong>Configurer un réseau local</strong><br><span class="muted">Plan d’adressage, VLAN et configuration d’un commutateur, avec schéma du réseau.</span></li><li><strong>Analyser et dépanner la connectivité</strong><br><span class="muted">Capture Wireshark commentée et diagnostic d’une panne réseau.</span></li></ul>
-<a class="btn btn-accent" href="traces/connecter.html">Voir les traces</a></article></div><div class="col-lg-4"><article class="comp-full"><h2>Programmer</h2><p>Automatiser des tâches et développer des outils pour les réseaux.</p>
-<p class="small fw-semibold mb-1">Traces prévues (AC à recopier depuis le PN)</p><ul><li><strong>Écrire des scripts d’automatisation</strong><br><span class="muted">Script Bash ou Python avec explication des étapes et résultat obtenu.</span></li><li><strong>Créer une page web</strong><br><span class="muted">Site statique en HTML et CSS, avec captures du rendu et du code.</span></li></ul>
-<a class="btn btn-accent" href="traces/programmer.html">Voir les traces</a></article></div></div>
-</div></section>
+<section class="page-head"><div class="container"><h1 class="grad">Portfolio de compétences</h1><p class="lead muted mb-0">Les trois compétences du programme national R&amp;T de première année, reliées à des traces de mes SAÉ.</p></div></section><section class="section"><div class="container"><div class="row g-4"><div class="col-lg-4 reveal"><article class="card-x"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="7" rx="1.5"/><rect x="3" y="14" width="18" height="7" rx="1.5"/><path d="M7 6.5h.01M7 17.5h.01M12 6.5h5M12 17.5h5"/></svg><h2 class="h3">Administrer</h2><p class="muted">Gérer et sécuriser les systèmes et les services d’un réseau.</p><p class="small fw-bold mb-1 mono">Traces prévues</p><ul><li>Installer et configurer un système Linux</li><li>Mettre en place des services de base</li></ul><a class="btn btn-accent" href="traces/administrer.html">Voir les traces</a></article></div><div class="col-lg-4 reveal"><article class="card-x"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="5" r="2.5"/><circle cx="5" cy="19" r="2.5"/><circle cx="19" cy="19" r="2.5"/><path d="M11 7.3 6 16.7M13 7.3l5 9.4M7.5 19h9"/></svg><h2 class="h3">Connecter</h2><p class="muted">Concevoir, configurer et dépanner les infrastructures réseau.</p><p class="small fw-bold mb-1 mono">Traces prévues</p><ul><li>Configurer un réseau local</li><li>Analyser et dépanner la connectivité</li></ul><a class="btn btn-accent" href="traces/connecter.html">Voir les traces</a></article></div><div class="col-lg-4 reveal"><article class="card-x"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></svg><h2 class="h3">Programmer</h2><p class="muted">Automatiser des tâches et développer des outils pour les réseaux.</p><p class="small fw-bold mb-1 mono">Traces prévues</p><ul><li>Écrire des scripts d’automatisation</li><li>Créer une page web</li></ul><a class="btn btn-accent" href="traces/programmer.html">Voir les traces</a></article></div></div></div></section>
 </main>
 <footer class="site-footer">
 <div class="container d-flex flex-column flex-md-row justify-content-between gap-3">
@@ -42,9 +32,11 @@
 <li class="list-inline-item"><a href="mentions.html#mentions">Mentions légales</a></li>
 <li class="list-inline-item"><a href="mentions.html#credits">Crédits</a></li>
 <li class="list-inline-item"><a href="https://github.com/kyllianlelieux" target="_blank" rel="noopener">GitHub</a></li>
+<li class="list-inline-item"><a href="mailto:kyllianlelieux.pro@gmail.com">Contact</a></li>
 </ul>
 </div>
 </footer>
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/main.js"></script>
 </body>
 </html>

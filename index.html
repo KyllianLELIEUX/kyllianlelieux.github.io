@@ -1,20 +1,21 @@
 <!DOCTYPE html>
-<html lang="fr">
+<html lang="fr" data-bs-theme="dark">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="Portfolio de Kyllian LELIEUX, étudiant en BUT Réseaux et Télécommunications, parcours Cybersécurité.">
+<meta name="theme-color" content="#0b0e13">
 <title>Accueil | Kyllian LELIEUX</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Serif:wght@500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
 <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
 <link href="css/style.css" rel="stylesheet">
 </head>
 <body>
 <a class="visually-hidden-focusable skip" href="#contenu">Aller au contenu</a>
 <header>
-<nav class="navbar navbar-expand-md navbar-dark site-nav">
+<nav class="navbar navbar-expand-md navbar-dark fixed-top site-nav">
 <div class="container">
 <a class="navbar-brand" href="index.html">Kyllian LELIEUX</a>
 <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Ouvrir le menu"><span class="navbar-toggler-icon"></span></button>
@@ -24,35 +25,38 @@
 <main id="contenu">
 
 <section class="hero">
+<canvas id="net" aria-hidden="true"></canvas>
 <div class="container">
 <div class="row align-items-center g-5">
-<div class="col-lg-7">
-<p class="kicker">Étudiant en BUT Réseaux et Télécommunications</p>
-<h1>Kyllian LELIEUX</h1>
-<p class="lead">Parcours Cybersécurité. J’apprends à concevoir des réseaux fiables et à les protéger.</p>
-<p>Bonjour, je m’appelle Kyllian. Remplacez ce texte par votre présentation : votre parcours, ce qui vous a amené vers les réseaux et la sécurité, et ce que vous cherchez (stage, alternance, poursuite d’études).</p>
+<div class="col-lg-6">
+<p class="kicker">// BUT Réseaux &amp; Télécommunications · Cybersécurité</p>
+<h1><span class="grad">Kyllian LELIEUX</span></h1>
+<p class="role" data-typed="Étudiant en cybersécurité|Administrateur réseaux en formation|Futur expert en sécurité des systèmes" aria-label="Étudiant en cybersécurité"></p>
+<p class="mt-3">Je suis étudiant en première année de BUT R&amp;T à l’IUT de Béthune. J’apprends à concevoir, administrer et sécuriser des réseaux. Ce site rassemble mon CV, mes compétences et mes projets.</p>
 <div class="d-flex flex-wrap gap-2 mt-4">
-<a class="btn btn-accent" href="cv.html">Consulter mon CV</a>
-<a class="btn btn-outline-dark" href="portfolio.html">Voir mon portfolio</a>
+<a class="btn btn-accent btn-lg" href="portfolio.html">Voir mon portfolio</a>
+<a class="btn btn-ghost btn-lg" href="cv.html">Mon CV</a>
+</div>
+<p class="mt-4 mb-0 mono small"><a href="https://github.com/kyllianlelieux" target="_blank" rel="noopener">GitHub</a> · <a href="mailto:kyllianlelieux.pro@gmail.com">kyllianlelieux.pro@gmail.com</a></p>
+</div>
+<div class="col-lg-6">
+<div class="term" data-lines="$ whoami§kyllian · étudiant BUT R&T · parcours Cybersécurité§$ cat formation.txt§IUT de Béthune · Université d’Artois§$ ls competences/§administrer  connecter  programmer§$ nmap -sV mon-parcours§22/tcp   ouvert  Linux · administration§80/tcp   ouvert  HTML · CSS · Bootstrap§443/tcp  en cours  Cybersécurité" role="img" aria-label="Terminal présentant mon profil">
+<div class="term-bar"><i></i><i></i><i></i><span>kyllian@isbergues:~</span></div>
+<div class="term-body"></div></div>
 </div>
 </div>
-<div class="col-lg-5">
-<div class="avatar" role="img" aria-label="Emplacement de la photo de profil">KL</div>
-<ul class="list-unstyled links mt-4 text-center">
-<li><a href="https://github.com/kyllianlelieux" target="_blank" rel="noopener">GitHub</a></li>
-<li><a href="mailto:kyllianlelieux.pro@gmail.com">kyllianlelieux.pro@gmail.com</a></li>
-</ul>
-</div>
-</div>
-</div>
-</section>
-<section class="section">
-<div class="container">
-<h2>Mes trois compétences</h2>
-<p class="muted">Chaque compétence du programme national mène à des traces issues de mes SAÉ.</p>
-<div class="row g-4 mt-1"><div class="col-md-4"><a class="comp" href="traces/administrer.html"><h3>Administrer</h3><p>Gérer et sécuriser les systèmes et les services d’un réseau.</p><span>Voir les traces</span></a></div><div class="col-md-4"><a class="comp" href="traces/connecter.html"><h3>Connecter</h3><p>Concevoir, configurer et dépanner les infrastructures réseau.</p><span>Voir les traces</span></a></div><div class="col-md-4"><a class="comp" href="traces/programmer.html"><h3>Programmer</h3><p>Automatiser des tâches et développer des outils pour les réseaux.</p><span>Voir les traces</span></a></div></div>
 </div>
 </section>
+<section class="section"><div class="container">
+<h2 class="sec-title reveal">Boîte à outils</h2>
+<p class="muted reveal">Les outils que j’utilise en formation.</p>
+<div class="chips reveal"><span class="chip">Linux</span><span class="chip">Bash</span><span class="chip">Python</span><span class="chip">Wireshark</span><span class="chip">Cisco Packet Tracer</span><span class="chip">VirtualBox</span><span class="chip">SSH</span><span class="chip">Git &amp; GitHub</span><span class="chip">HTML / CSS</span><span class="chip">Bootstrap</span></div>
+</div></section>
+<section class="section pt-0"><div class="container">
+<h2 class="sec-title reveal">Mes trois compétences</h2>
+<p class="muted reveal">Chaque compétence du programme national mène à des traces issues de mes SAÉ.</p>
+<div class="row g-4 mt-1"><div class="col-md-4 reveal"><a class="card-x" href="traces/administrer.html"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="7" rx="1.5"/><rect x="3" y="14" width="18" height="7" rx="1.5"/><path d="M7 6.5h.01M7 17.5h.01M12 6.5h5M12 17.5h5"/></svg><h3>Administrer</h3><p class="muted">Gérer et sécuriser les systèmes et les services d’un réseau.</p><span class="go">voir les traces →</span></a></div><div class="col-md-4 reveal"><a class="card-x" href="traces/connecter.html"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="5" r="2.5"/><circle cx="5" cy="19" r="2.5"/><circle cx="19" cy="19" r="2.5"/><path d="M11 7.3 6 16.7M13 7.3l5 9.4M7.5 19h9"/></svg><h3>Connecter</h3><p class="muted">Concevoir, configurer et dépanner les infrastructures réseau.</p><span class="go">voir les traces →</span></a></div><div class="col-md-4 reveal"><a class="card-x" href="traces/programmer.html"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></svg><h3>Programmer</h3><p class="muted">Automatiser des tâches et développer des outils pour les réseaux.</p><span class="go">voir les traces →</span></a></div></div>
+</div></section>
 </main>
 <footer class="site-footer">
 <div class="container d-flex flex-column flex-md-row justify-content-between gap-3">
@@ -61,9 +65,11 @@
 <li class="list-inline-item"><a href="mentions.html#mentions">Mentions légales</a></li>
 <li class="list-inline-item"><a href="mentions.html#credits">Crédits</a></li>
 <li class="list-inline-item"><a href="https://github.com/kyllianlelieux" target="_blank" rel="noopener">GitHub</a></li>
+<li class="list-inline-item"><a href="mailto:kyllianlelieux.pro@gmail.com">Contact</a></li>
 </ul>
 </div>
 </footer>
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/main.js"></script>
 </body>
 </html>
